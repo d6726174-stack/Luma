@@ -1,4 +1,8 @@
-# Luma 2.0.3
+# Luma
+
+**Arch Linux 2.0.4** · Исправлено пустое окно Кадра. После установки Кадр открывается автоматически.
+
+**Windows и Debian 2.0.3**
 
 Каталог приложений для Windows и Linux. Выберите несколько программ и установите их за один раз. В разделе «Мои приложения» можно проверить обновления или удалить программу.
 
@@ -21,9 +25,9 @@
 | Windows 10 и 11 | [Luma.exe](https://github.com/d6726174-stack/Luma/releases/download/v2.0.3/Luma-2.0.3.exe) |
 | Debian 12 · amd64 | [Пакет DEB](https://github.com/d6726174-stack/Luma/releases/download/v2.0.3/luma-linux_2.0.3-1_debian12_amd64.deb) |
 | Debian 13 · amd64 | [Пакет DEB](https://github.com/d6726174-stack/Luma/releases/download/v2.0.3/luma-linux_2.0.3-1_debian13_amd64.deb) |
-| Arch Linux · x86_64 · Python 3.14 | [Пакет pacman](https://github.com/d6726174-stack/Luma/releases/download/v2.0.3/luma-linux-2.0.3-1-x86_64.pkg.tar) |
+| Arch Linux · x86_64 · Python 3.14 | [Пакет pacman](https://github.com/d6726174-stack/Luma/releases/download/v2.0.4/luma-linux-2.0.4-1-x86_64.pkg.tar) |
 
-[Все файлы релиза](https://github.com/d6726174-stack/Luma/releases/tag/v2.0.3)
+[Все релизы](https://github.com/d6726174-stack/Luma/releases)
 
 ## Windows
 
@@ -48,7 +52,7 @@ sudo apt install ./luma-linux_2.0.3-1_debian13_amd64.deb
 **Arch Linux**
 
 ```sh
-sudo pacman -U ./luma-linux-2.0.3-1-x86_64.pkg.tar
+sudo pacman -U ./luma-linux-2.0.4-1-x86_64.pkg.tar
 ```
 
 Запустите Luma из меню приложений или командой `luma-linux` от обычного пользователя. Нужны графический рабочий стол, X11 или XWayland и агент polkit. Сборки содержат байт-код для системного Python 3.11 в Debian 12, 3.13 в Debian 13 и 3.14 в Arch.
